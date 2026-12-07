@@ -6,6 +6,7 @@ I*.class
 
 # Package Files #
 *.jar
+!gradle/wrapper/gradle-wrapper.jar
 *.war
 *.ear
 
@@ -15,6 +16,9 @@ out/*
 
 
 /target/
+/build/
+.gradle/
+.kotlin/
 .settings/*
 .project
 /bin/
